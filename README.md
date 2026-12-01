@@ -37,7 +37,6 @@ genres ──< albums >── artists
 | `02_data.sql` | Inserts sample data (real catalog, synthetic users and listens) |
 | `03_dml.sql` | INSERT / UPDATE / DELETE examples |
 | `04_queries.sql` | 21 analytical queries |
-| `DEFENSE_NOTES_ru.md` | Defense notes (in Russian) |
 
 ## How to run
 
