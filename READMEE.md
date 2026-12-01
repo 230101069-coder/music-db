@@ -139,7 +139,7 @@ extension, or in pgAdmin. The scripts can be re-run: `01_schema.sql` drops and r
 | Q20 | Weekly plays, running total, change | `SUM() OVER`, `LAG` |
 | Q21 | Premium vs free users | `LEFT JOIN`, `CASE`, `NULLIF` |
 
-Full output: [`results/query_results.txt`](results/query_results.txt).
+Full output: [`results/query_results.txt`](query_results.txt).
 
 ## Key findings
 
