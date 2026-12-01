@@ -1,0 +1,789 @@
+ tracks | users | listens 
+--------+-------+---------
+    139 |    99 |    3930
+(1 row)
+
+          title          | duration_sec | duration 
+-------------------------+--------------+----------
+ Blue Train              |          647 | 10:47
+ Pursuance               |          642 | 10:42
+ Freddie Freeloader      |          586 | 9:46
+ Moment's Notice         |          566 | 9:26
+ So What                 |          562 | 9:22
+ Runaway                 |          548 | 9:08
+ Stairway to Heaven      |          482 | 8:02
+ Acknowledgement         |          462 | 7:42
+ Strange Meadowlark      |          462 | 7:42
+ Resolution              |          440 | 7:20
+ When the Levee Breaks   |          427 | 7:07
+ Psalm                   |          427 | 7:07
+ Locomotion              |          427 | 7:07
+ Blue Rondo a la Turk    |          408 | 6:48
+ Stan                    |          404 | 6:44
+ Wherever I May Roam     |          404 | 6:44
+ Nothing Else Matters    |          388 | 6:28
+ The Unforgiven          |          387 | 6:27
+ Monster                 |          378 | 6:18
+ Get Lucky               |          369 | 6:09
+ Virgo's Groove          |          368 | 6:08
+ Gorgeous                |          358 | 5:58
+ Bohemian Rhapsody       |          355 | 5:55
+ Marvins Room            |          347 | 5:47
+ Sing for the Moment     |          339 | 5:39
+ Instant Crush           |          337 | 5:37
+ Blue in Green           |          337 | 5:37
+ Enter Sandman           |          331 | 5:31
+ Sad but True            |          324 | 5:24
+ Take Five               |          324 | 5:24
+ Three to Get Ready      |          324 | 5:24
+ One More Time           |          320 | 5:20
+ Smells Like Teen Spirit |          301 | 5:01
+(33 rows)
+
+    country     
+----------------
+ Brazil
+ France
+ Germany
+ India
+ Japan
+ Kazakhstan
+ Kyrgyzstan
+ Poland
+ Russia
+ Spain
+ Turkey
+ USA
+ United Kingdom
+ Uzbekistan
+(14 rows)
+
+ total_plays | active_users | tracks_played | hours_listened | avg_seconds_per_play |     first_play      |      last_play      
+-------------+--------------+---------------+----------------+----------------------+---------------------+---------------------
+        3930 |           98 |           134 |          212.1 |                  194 | 2026-06-01 07:54:46 | 2026-11-28 23:55:25
+(1 row)
+
+        track        |     artist     |          album          | plays 
+---------------------+----------------+-------------------------+-------
+ Blinding Lights     | The Weeknd     | After Hours             |   183
+ God's Plan          | Drake          | Scorpion                |   148
+ Bohemian Rhapsody   | Queen          | A Night at the Opera    |   139
+ Shake It Off        | Taylor Swift   | 1989                    |   120
+ The Real Slim Shady | Eminem         | The Marshall Mathers LP |   120
+ HUMBLE.             | Kendrick Lamar | DAMN.                   |   118
+ Shape of You        | Ed Sheeran     | Divide                  |    82
+ Wake Me Up          | Avicii         | True                    |    80
+ Anti-Hero           | Taylor Swift   | Midnights               |    74
+ Come Together       | The Beatles    | Abbey Road              |    74
+(10 rows)
+
+     artist     | plays | unique_listeners | hours 
+----------------+-------+------------------+-------
+ Eminem         |   276 |               44 | 18.59
+ Drake          |   343 |               48 | 16.94
+ Taylor Swift   |   377 |               44 | 16.33
+ Queen          |   292 |               41 | 15.55
+ Daft Punk      |   170 |               32 | 11.83
+ Metallica      |   126 |               27 | 10.08
+ The Weeknd     |   221 |               35 |  9.71
+ Coldplay       |   177 |               36 |  8.98
+ Kanye West     |    99 |               36 |  7.42
+ Adele          |   128 |               42 |  7.31
+ Avicii         |   132 |               27 |  7.23
+ Rihanna        |   139 |               29 |  7.07
+ Bruno Mars     |   137 |               35 |  6.93
+ Billie Eilish  |   145 |               39 |  6.52
+ Ed Sheeran     |   145 |               37 |  6.37
+ The Beatles    |   115 |               34 |  5.85
+ Beyonce        |   104 |               27 |  5.65
+ Kendrick Lamar |   152 |               45 |  5.60
+ Led Zeppelin   |    81 |               28 |  5.39
+ SZA            |   119 |               22 |  5.20
+ Calvin Harris  |   108 |               31 |  5.12
+ Dua Lipa       |   117 |               34 |  4.64
+ Miles Davis    |    39 |               12 |  4.59
+ John Coltrane  |    36 |               13 |  4.52
+ Arctic Monkeys |    69 |               27 |  3.20
+ Nirvana        |    53 |               26 |  3.18
+ Dave Brubeck   |    30 |               11 |  2.29
+(27 rows)
+
+  genre  | plays 
+---------+-------
+ Pop     |  1049
+ Rock    |   913
+ Hip-Hop |   870
+ R&B     |   583
+(4 rows)
+
+       track        |   album    
+--------------------+------------
+ Come as You Are    | Nevermind
+ Octopus's Garden   | Abbey Road
+ Daddy Lessons      | Lemonade
+ Consideration      | Anti
+ Strange Meadowlark | Time Out
+(5 rows)
+
+   username   | subscription | plays | segment  
+--------------+--------------+-------+----------
+ aidos_k      | premium      |   228 | heavy
+ amina_s      | free         |   216 | heavy
+ david_s      | premium      |   152 | heavy
+ olga_n       | premium      |   143 | heavy
+ kaito_v      | premium      |   127 | heavy
+ amina_b      | free         |    99 | heavy
+ elena_s      | premium      |    95 | heavy
+ beatriz_s    | premium      |    92 | heavy
+ yui_t        | free         |    92 | heavy
+ maxim_s      | free         |    91 | heavy
+ nurlan_v     | free         |    86 | heavy
+ emre_b       | premium      |    76 | regular
+ kacper_s     | premium      |    74 | regular
+ oliver_p     | free         |    73 | regular
+ john_d       | premium      |    72 | regular
+ tyler_t      | free         |    70 | regular
+ george_g     | premium      |    68 | regular
+ priya_f      | premium      |    61 | regular
+ rohan_p      | free         |    61 | regular
+ lukas_m      | premium      |    60 | regular
+ pavel_t      | free         |    56 | regular
+ amina_g      | premium      |    50 | regular
+ arman_k      | free         |    50 | regular
+ elena_b      | premium      |    50 | regular
+ sarah_k      | premium      |    50 | regular
+ madina_t     | free         |    48 | regular
+ sofia_g      | premium      |    48 | regular
+ piotr_z      | free         |    47 | regular
+ madina_s     | premium      |    46 | regular
+ tyler_z      | premium      |    46 | regular
+ timur_b      | free         |    45 | regular
+ aigerim_a    | free         |    44 | regular
+ hannah_k     | free         |    44 | regular
+ lucia_f      | premium      |    44 | regular
+ olzhas_m     | free         |    43 | regular
+ aigerim_z    | free         |    41 | regular
+ madina_e     | free         |    38 | regular
+ maxim_n      | premium      |    38 | regular
+ zofia_k      | free         |    37 | regular
+ jessica_s    | premium      |    33 | regular
+ emily_w      | free         |    32 | regular
+ emma_e       | free         |    32 | regular
+ kacper_t     | premium      |    32 | regular
+ anna_d       | premium      |    31 | regular
+ nurlan_b     | free         |    31 | regular
+ ren_e        | premium      |    31 | regular
+ gulnara_t    | free         |    29 | casual
+ amina_n      | premium      |    28 | casual
+ anna_n       | premium      |    28 | casual
+ hannah_d     | free         |    28 | casual
+ natalia_r    | free         |    28 | casual
+ sergey_t     | free         |    28 | casual
+ jessica_a    | free         |    25 | casual
+ jessica_f    | free         |    25 | casual
+ ermek_z      | free         |    24 | casual
+ lucas_s      | free         |    24 | casual
+ alina_r      | premium      |    23 | casual
+ bekzat_f     | free         |    23 | casual
+ megan_n      | free         |    23 | casual
+ yerlan_n     | free         |    23 | casual
+ carla_n      | free         |    20 | casual
+ ivan_p       | free         |    20 | casual
+ yerlan_g     | free         |    20 | casual
+ javlon_d     | free         |    19 | casual
+ leon_r       | free         |    19 | casual
+ nilufar_k    | free         |    19 | casual
+ nurlan_n     | premium      |    19 | casual
+ aoi_b        | free         |    18 | casual
+ hugo_k       | free         |    16 | casual
+ manon_k      | premium      |    16 | casual
+ yuki_t       | free         |    16 | casual
+ aruzhan_t    | premium      |    15 | casual
+ daulet_t     | premium      |    15 | casual
+ elena_t      | free         |    15 | casual
+ bekzat_g     | premium      |    14 | casual
+ daulet_g     | free         |    14 | casual
+ yui_g        | free         |    14 | casual
+ amina_k      | free         |    13 | casual
+ carla_f      | free         |    11 | casual
+ nazira_g     | free         |    11 | casual
+ olzhas_p     | free         |    10 | casual
+ arjun_d      | premium      |     9 | casual
+ jessica_k    | free         |     9 | casual
+ kaito_e      | free         |     9 | casual
+ vikram_p     | free         |     9 | casual
+ yerlan_a     | free         |     9 | casual
+ can_p        | free         |     8 | casual
+ gulnara_a    | free         |     8 | casual
+ nurlan_a     | free         |     8 | casual
+ arman_f      | free         |     7 | casual
+ dana_z       | free         |     7 | casual
+ aliya_t      | free         |     6 | casual
+ gabriel_e    | premium      |     6 | casual
+ laura_r      | free         |     6 | casual
+ maja_g       | free         |     6 | casual
+ chloe_r      | free         |     3 | casual
+ defne_m      | free         |     3 | casual
+ haruto_g     | free         |     1 | casual
+ new_listener | free         |     0 | inactive
+(99 rows)
+
+          track          | plays 
+-------------------------+-------
+ Blinding Lights         |   183
+ God's Plan              |   148
+ Bohemian Rhapsody       |   139
+ The Real Slim Shady     |   120
+ Shake It Off            |   120
+ HUMBLE.                 |   118
+ Shape of You            |    82
+ Wake Me Up              |    80
+ Anti-Hero               |    74
+ Come Together           |    74
+ Stan                    |    73
+ Kiss It Better          |    70
+ You're My Best Friend   |    63
+ Don't Start Now         |    63
+ Get Lucky               |    59
+ 24K Magic               |    57
+ Kill Bill               |    55
+ Blank Space             |    54
+ bad guy                 |    52
+ Yellow                  |    52
+ We Will Rock You        |    51
+ One More Time           |    51
+ Enter Sandman           |    48
+ Take Care               |    45
+ Sing for the Moment     |    44
+ Work                    |    43
+ Marvins Room            |    42
+ Without Me              |    39
+ Karma                   |    39
+ Violet Hill             |    38
+ Set Fire to the Rain    |    37
+ Smells Like Teen Spirit |    35
+ Hello                   |    34
+ Levitating              |    34
+ Nonstop                 |    33
+ Digital Love            |    32
+ Rolling in the Deep     |    30
+ Style                   |    30
+ We Found Love           |    30
+ Bounce                  |    30
+(40 rows)
+
+ username  |    country     
+-----------+----------------
+ aidos_k   | Kazakhstan
+ amina_b   | Kazakhstan
+ amina_n   | Kazakhstan
+ anna_d    | Russia
+ anna_n    | Germany
+ arman_k   | Kazakhstan
+ bekzat_f  | Kazakhstan
+ can_p     | Turkey
+ chloe_r   | France
+ david_s   | USA
+ elena_b   | Russia
+ elena_s   | Russia
+ elena_t   | Russia
+ emre_b    | Turkey
+ ermek_z   | Kyrgyzstan
+ gulnara_t | Kazakhstan
+ hugo_k    | France
+ ivan_p    | Russia
+ jessica_a | USA
+ jessica_k | USA
+ jessica_s | USA
+ john_d    | USA
+ kaito_e   | Japan
+ lucas_s   | France
+ madina_t  | Uzbekistan
+ maxim_n   | Russia
+ maxim_s   | Russia
+ megan_n   | USA
+ natalia_r | Russia
+ nazira_g  | Kyrgyzstan
+ nurlan_b  | Kazakhstan
+ oliver_p  | United Kingdom
+ olzhas_p  | Kazakhstan
+ pavel_t   | Russia
+ rohan_p   | India
+ sarah_k   | USA
+ timur_b   | Kazakhstan
+ tyler_z   | USA
+ yerlan_a  | Kazakhstan
+ yerlan_n  | Kazakhstan
+ zofia_k   | Poland
+(41 rows)
+
+                   album                   |      longest_track      | duration_sec 
+-------------------------------------------+-------------------------+--------------
+ Blue Train                                | Blue Train              |          647
+ A Love Supreme                            | Pursuance               |          642
+ Kind of Blue                              | Freddie Freeloader      |          586
+ My Beautiful Dark Twisted Fantasy         | Runaway                 |          548
+ Led Zeppelin IV                           | Stairway to Heaven      |          482
+ Time Out                                  | Strange Meadowlark      |          462
+ The Marshall Mathers LP                   | Stan                    |          404
+ Metallica (The Black Album)               | Wherever I May Roam     |          404
+ Random Access Memories                    | Get Lucky               |          369
+ Renaissance                               | Virgo's Groove          |          368
+ A Night at the Opera                      | Bohemian Rhapsody       |          355
+ Take Care                                 | Marvins Room            |          347
+ The Eminem Show                           | Sing for the Moment     |          339
+ Discovery                                 | One More Time           |          320
+ Nevermind                                 | Smells Like Teen Spirit |          301
+ Parachutes                                | Shiver                  |          299
+ Happier Than Ever                         | Happier Than Ever       |          298
+ 25                                        | Hello                   |          295
+ Lemonade                                  | Daddy Lessons           |          289
+ 21                                        | Someone Like You        |          285
+ SOS                                       | Good Days               |          279
+ AM                                        | Do I Wanna Know?        |          272
+ Divide                                    | Perfect                 |          263
+ 24K Magic                                 | Versace on the Floor    |          261
+ Abbey Road                                | Come Together           |          259
+ True                                      | Hey Brother             |          255
+ Anti                                      | Kiss It Better          |          254
+ Viva la Vida or Death and All His Friends | Strawberry Swing        |          249
+ Scorpion                                  | Nonstop                 |          238
+ After Hours                               | In Your Eyes            |          237
+ 1989                                      | Blank Space             |          231
+ 1989                                      | Style                   |          231
+ 18 Months                                 | Bounce                  |          222
+ Future Nostalgia                          | Break My Heart          |          221
+ Dawn FM                                   | Out of Time             |          214
+ DAMN.                                     | LOVE.                   |          213
+ Midnights                                 | Karma                   |          204
+ When We All Fall Asleep, Where Do We Go?  | when the party's over   |          200
+ News of the World                         | We Are the Champions    |          179
+(39 rows)
+
+     artist     | plays | skips | skip_rate_pct | full_play_pct 
+----------------+-------+-------+---------------+---------------
+ Led Zeppelin   |    81 |    23 |          28.4 |          59.3
+ Ed Sheeran     |   145 |    41 |          28.3 |          56.6
+ Kendrick Lamar |   152 |    37 |          24.3 |          67.8
+ Taylor Swift   |   377 |    85 |          22.5 |          63.1
+ Kanye West     |    99 |    22 |          22.2 |          67.7
+ Dua Lipa       |   117 |    26 |          22.2 |          67.5
+ Coldplay       |   177 |    39 |          22.0 |          63.3
+ Eminem         |   276 |    58 |          21.0 |          67.4
+ Nirvana        |    53 |    11 |          20.8 |          69.8
+ Arctic Monkeys |    69 |    14 |          20.3 |          69.6
+ Drake          |   343 |    69 |          20.1 |          67.1
+ Dave Brubeck   |    30 |     6 |          20.0 |          80.0
+ The Beatles    |   115 |    22 |          19.1 |          71.3
+ Rihanna        |   139 |    26 |          18.7 |          74.1
+ Queen          |   292 |    54 |          18.5 |          70.5
+ Daft Punk      |   170 |    30 |          17.6 |          66.5
+ The Weeknd     |   221 |    37 |          16.7 |          67.9
+ Calvin Harris  |   108 |    18 |          16.7 |          71.3
+ Billie Eilish  |   145 |    24 |          16.6 |          67.6
+ SZA            |   119 |    19 |          16.0 |          75.6
+ Metallica      |   126 |    20 |          15.9 |          74.6
+ Avicii         |   132 |    21 |          15.9 |          75.0
+ Adele          |   128 |    20 |          15.6 |          69.5
+ Bruno Mars     |   137 |    19 |          13.9 |          74.5
+ Beyonce        |   104 |    14 |          13.5 |          73.1
+ John Coltrane  |    36 |     4 |          11.1 |          77.8
+ Miles Davis    |    39 |     3 |           7.7 |          69.2
+(27 rows)
+
+     time_of_day      | plays 
+----------------------+-------
+ 1. morning (06-11)   |   779
+ 2. afternoon (12-17) |  1179
+ 3. evening (18-23)   |  1774
+ 4. night (00-05)     |   198
+(4 rows)
+
+    country     
+----------------
+ Barbados
+ Brazil
+ Canada
+ France
+ Germany
+ India
+ Japan
+ Kazakhstan
+ Kyrgyzstan
+ Poland
+ Russia
+ Spain
+ Sweden
+ Turkey
+ United Kingdom
+ USA
+ United Kingdom
+ Uzbekistan
+(18 rows)
+
+ username  
+-----------
+ amina_n
+ amina_s
+ anna_n
+ aoi_b
+ beatriz_s
+ daulet_t
+ defne_m
+ elena_s
+ emily_w
+ ermek_z
+ hannah_k
+ javlon_d
+ jessica_f
+ jessica_s
+ kacper_t
+ lucas_s
+ lukas_m
+ madina_s
+ nurlan_v
+ pavel_t
+ ren_e
+ sergey_t
+ sofia_g
+(23 rows)
+
+ username  
+-----------
+ aliya_t
+ amina_n
+ anna_n
+ aoi_b
+ arjun_d
+ chloe_r
+ defne_m
+ elena_b
+ emily_w
+ ermek_z
+ gabriel_e
+ gulnara_t
+ haruto_g
+ ivan_p
+ javlon_d
+ jessica_f
+ laura_r
+ leon_r
+ madina_s
+ megan_n
+ nilufar_k
+ nurlan_v
+ pavel_t
+ sofia_g
+ timur_b
+ tyler_z
+(26 rows)
+
+                  track                   |     artist     | plays | row_num | rnk | dense_rnk 
+------------------------------------------+----------------+-------+---------+-----+-----------
+ Blinding Lights                          | The Weeknd     |   183 |       1 |   1 |         1
+ God's Plan                               | Drake          |   148 |       2 |   2 |         2
+ Bohemian Rhapsody                        | Queen          |   139 |       3 |   3 |         3
+ Shake It Off                             | Taylor Swift   |   120 |       4 |   4 |         4
+ The Real Slim Shady                      | Eminem         |   120 |       5 |   4 |         4
+ HUMBLE.                                  | Kendrick Lamar |   118 |       6 |   6 |         5
+ Shape of You                             | Ed Sheeran     |    82 |       7 |   7 |         6
+ Wake Me Up                               | Avicii         |    80 |       8 |   8 |         7
+ Anti-Hero                                | Taylor Swift   |    74 |       9 |   9 |         8
+ Come Together                            | The Beatles    |    74 |      10 |   9 |         8
+ Stan                                     | Eminem         |    73 |      11 |  11 |         9
+ Kiss It Better                           | Rihanna        |    70 |      12 |  12 |        10
+ Don't Start Now                          | Dua Lipa       |    63 |      13 |  13 |        11
+ You're My Best Friend                    | Queen          |    63 |      14 |  13 |        11
+ Get Lucky                                | Daft Punk      |    59 |      15 |  15 |        12
+ 24K Magic                                | Bruno Mars     |    57 |      16 |  16 |        13
+ Kill Bill                                | SZA            |    55 |      17 |  17 |        14
+ Blank Space                              | Taylor Swift   |    54 |      18 |  18 |        15
+ bad guy                                  | Billie Eilish  |    52 |      19 |  19 |        16
+ Yellow                                   | Coldplay       |    52 |      20 |  19 |        16
+ One More Time                            | Daft Punk      |    51 |      21 |  21 |        17
+ We Will Rock You                         | Queen          |    51 |      22 |  21 |        17
+ Enter Sandman                            | Metallica      |    48 |      23 |  23 |        18
+ Take Care                                | Drake          |    45 |      24 |  24 |        19
+ Sing for the Moment                      | Eminem         |    44 |      25 |  25 |        20
+ Work                                     | Rihanna        |    43 |      26 |  26 |        21
+ Marvins Room                             | Drake          |    42 |      27 |  27 |        22
+ Karma                                    | Taylor Swift   |    39 |      28 |  28 |        23
+ Without Me                               | Eminem         |    39 |      29 |  28 |        23
+ Violet Hill                              | Coldplay       |    38 |      30 |  30 |        24
+ Set Fire to the Rain                     | Adele          |    37 |      31 |  31 |        25
+ Smells Like Teen Spirit                  | Nirvana        |    35 |      32 |  32 |        26
+ Hello                                    | Adele          |    34 |      33 |  33 |        27
+ Levitating                               | Dua Lipa       |    34 |      34 |  33 |        27
+ Nonstop                                  | Drake          |    33 |      35 |  35 |        28
+ Digital Love                             | Daft Punk      |    32 |      36 |  36 |        29
+ Bounce                                   | Calvin Harris  |    30 |      37 |  37 |        30
+ Rolling in the Deep                      | Adele          |    30 |      38 |  37 |        30
+ Style                                    | Taylor Swift   |    30 |      39 |  37 |        30
+ We Found Love                            | Calvin Harris  |    30 |      40 |  37 |        30
+ Do I Wanna Know?                         | Arctic Monkeys |    29 |      41 |  41 |        31
+ Power                                    | Kanye West     |    29 |      42 |  41 |        31
+ We Are the Champions                     | Queen          |    29 |      43 |  41 |        31
+ Castle on the Hill                       | Ed Sheeran     |    28 |      44 |  44 |        32
+ Sad but True                             | Metallica      |    28 |      45 |  44 |        32
+ That's What I Like                       | Bruno Mars     |    28 |      46 |  44 |        32
+ Crew Love                                | Drake          |    26 |      47 |  47 |        33
+ Finesse                                  | Bruno Mars     |    26 |      48 |  47 |        33
+ Needed Me                                | Rihanna        |    26 |      49 |  47 |        33
+ Sweet Nothing                            | Calvin Harris  |    26 |      50 |  47 |        33
+ Versace on the Floor                     | Bruno Mars     |    26 |      51 |  47 |        33
+ Bejeweled                                | Taylor Swift   |    25 |      52 |  52 |        34
+ Break My Soul                            | Beyonce        |    25 |      53 |  52 |        34
+ Good Days                                | SZA            |    25 |      54 |  52 |        34
+ DNA.                                     | Kendrick Lamar |    24 |      55 |  55 |        35
+ Monster                                  | Kanye West     |    24 |      56 |  55 |        35
+ Stairway to Heaven                       | Led Zeppelin   |    24 |      57 |  55 |        35
+ Feel So Close                            | Calvin Harris  |    22 |      58 |  58 |        36
+ Headlines                                | Drake          |    22 |      59 |  58 |        36
+ Hey Brother                              | Avicii         |    22 |      60 |  58 |        36
+ So What                                  | Miles Davis    |    22 |      61 |  58 |        36
+ Wherever I May Roam                      | Metallica      |    22 |      62 |  58 |        36
+ Why'd You Only Call Me When You're High? | Arctic Monkeys |    22 |      63 |  58 |        36
+ Bad Blood                                | Taylor Swift   |    21 |      64 |  64 |        37
+ Formation                                | Beyonce        |    21 |      65 |  64 |        37
+ Take Five                                | Dave Brubeck   |    21 |      66 |  64 |        37
+ Going to California                      | Led Zeppelin   |    20 |      67 |  67 |        38
+ Happier Than Ever                        | Billie Eilish  |    20 |      68 |  67 |        38
+ Save Your Tears                          | The Weeknd     |    20 |      69 |  67 |        38
+ Shirt                                    | SZA            |    20 |      70 |  67 |        38
+ All of the Lights                        | Kanye West     |    19 |      71 |  71 |        39
+ Snooze                                   | SZA            |    19 |      72 |  71 |        39
+ Black Dog                                | Led Zeppelin   |    18 |      73 |  73 |        40
+ Galway Girl                              | Ed Sheeran     |    18 |      74 |  73 |        40
+ Hold Up                                  | Beyonce        |    18 |      75 |  73 |        40
+ Shiver                                   | Coldplay       |    18 |      76 |  73 |        40
+ You Make Me                              | Avicii         |    18 |      77 |  73 |        40
+ In My Feelings                           | Drake          |    17 |      78 |  78 |        41
+ Instant Crush                            | Daft Punk      |    17 |      79 |  78 |        41
+ Perfect                                  | Ed Sheeran     |    17 |      80 |  78 |        41
+ Runaway                                  | Kanye West     |    17 |      81 |  78 |        41
+ Trouble                                  | Coldplay       |    17 |      82 |  78 |        41
+ In Your Eyes                             | The Weeknd     |    16 |      83 |  83 |        42
+ NDA                                      | Billie Eilish  |    16 |      84 |  83 |        42
+ Strawberry Swing                         | Coldplay       |    16 |      85 |  83 |        42
+ The Unforgiven                           | Metallica      |    16 |      86 |  83 |        42
+ Lost!                                    | Coldplay       |    15 |      87 |  87 |        43
+ Something                                | The Beatles    |    15 |      88 |  87 |        43
+ Lavender Haze                            | Taylor Swift   |    14 |      89 |  89 |        44
+ Oh! Darling                              | The Beatles    |    14 |      90 |  89 |        44
+ Someone Like You                         | Adele          |    14 |      91 |  89 |        44
+ Viva la Vida                             | Coldplay       |    14 |      92 |  89 |        44
+ Physical                                 | Dua Lipa       |    13 |      93 |  93 |        45
+ Therefore I Am                           | Billie Eilish  |    13 |      94 |  93 |        45
+ When the Levee Breaks                    | Led Zeppelin   |    13 |      95 |  93 |        45
+ When We Were Young                       | Adele          |    13 |      96 |  93 |        45
+ Alien Superstar                          | Beyonce        |    12 |      97 |  97 |        46
+ Here Comes the Sun                       | The Beatles    |    12 |      98 |  97 |        46
+ Nothing Else Matters                     | Metallica      |    12 |      99 |  97 |        46
+ Sorry                                    | Beyonce        |    12 |     100 |  97 |        46
+ when the party's over                    | Billie Eilish  |    12 |     101 |  97 |        46
+ Your Power                               | Billie Eilish  |    12 |     102 |  97 |        46
+ Harder, Better, Faster, Stronger         | Daft Punk      |    11 |     103 | 103 |        47
+ Arabella                                 | Arctic Monkeys |    10 |     104 | 104 |        48
+ bury a friend                            | Billie Eilish  |    10 |     105 | 104 |        48
+ Gorgeous                                 | Kanye West     |    10 |     106 | 104 |        48
+ ilomilo                                  | Billie Eilish  |    10 |     107 | 104 |        48
+ LOVE.                                    | Kendrick Lamar |    10 |     108 | 104 |        48
+ Love of My Life                          | Queen          |    10 |     109 | 104 |        48
+ Nice for What                            | Drake          |    10 |     110 | 104 |        48
+ Blue in Green                            | Miles Davis    |     9 |     111 | 111 |        49
+ Cuff It                                  | Beyonce        |     9 |     112 | 111 |        49
+ In Bloom                                 | Nirvana        |     9 |     113 | 111 |        49
+ Locomotion                               | John Coltrane  |     9 |     114 | 111 |        49
+ Freddie Freeloader                       | Miles Davis    |     8 |     115 | 115 |        50
+ Lay Me Down                              | Avicii         |     8 |     116 | 115 |        50
+ R U Mine?                                | Arctic Monkeys |     8 |     117 | 115 |        50
+ Blue Rondo a la Turk                     | Dave Brubeck   |     7 |     118 | 118 |        51
+ Don't Panic                              | Coldplay       |     7 |     119 | 118 |        51
+ Pursuance                                | John Coltrane  |     7 |     120 | 118 |        51
+ Virgo's Groove                           | Beyonce        |     7 |     121 | 118 |        51
+ Blue Train                               | John Coltrane  |     6 |     122 | 122 |        52
+ Moment's Notice                          | John Coltrane  |     6 |     123 | 122 |        52
+ Rock and Roll                            | Led Zeppelin   |     6 |     124 | 122 |        52
+ Break My Heart                           | Dua Lipa       |     5 |     125 | 125 |        53
+ Breed                                    | Nirvana        |     5 |     126 | 125 |        53
+ Addicted to You                          | Avicii         |     4 |     127 | 127 |        54
+ Lithium                                  | Nirvana        |     4 |     128 | 127 |        54
+ Resolution                               | John Coltrane  |     4 |     129 | 127 |        54
+ Acknowledgement                          | John Coltrane  |     2 |     130 | 130 |        55
+ Hallucinate                              | Dua Lipa       |     2 |     131 | 130 |        55
+ Out of Time                              | The Weeknd     |     2 |     132 | 130 |        55
+ Psalm                                    | John Coltrane  |     2 |     133 | 130 |        55
+ Three to Get Ready                       | Dave Brubeck   |     2 |     134 | 130 |        55
+(134 rows)
+
+   genre    | position |        track        |    artist    | plays 
+------------+----------+---------------------+--------------+-------
+ Electronic |        1 | Wake Me Up          | Avicii       |    80
+ Electronic |        2 | Get Lucky           | Daft Punk    |    59
+ Hip-Hop    |        1 | God's Plan          | Drake        |   148
+ Hip-Hop    |        2 | The Real Slim Shady | Eminem       |   120
+ Jazz       |        1 | So What             | Miles Davis  |    22
+ Jazz       |        2 | Take Five           | Dave Brubeck |    21
+ Pop        |        1 | Shake It Off        | Taylor Swift |   120
+ Pop        |        2 | Shape of You        | Ed Sheeran   |    82
+ R&B        |        1 | Blinding Lights     | The Weeknd   |   183
+ R&B        |        2 | Kiss It Better      | Rihanna      |    70
+ Rock       |        1 | Bohemian Rhapsody   | Queen        |   139
+ Rock       |        2 | Come Together       | The Beatles  |    74
+(12 rows)
+
+ username  | favourite_artist | plays 
+-----------+------------------+-------
+ aidos_k   | SZA              |    70
+ aigerim_a | Dua Lipa         |    15
+ aigerim_z | Avicii           |    26
+ alina_r   | Adele            |     8
+ aliya_t   | Coldplay         |     4
+ amina_b   | Metallica        |    29
+ amina_g   | The Weeknd       |    16
+ amina_k   | The Weeknd       |     9
+ amina_n   | Coldplay         |    12
+ amina_s   | Taylor Swift     |    83
+ anna_d    | Drake            |     9
+ anna_n    | Taylor Swift     |    12
+ aoi_b     | Adele            |     7
+ arjun_d   | Adele            |     2
+ arjun_d   | Billie Eilish    |     2
+ arjun_d   | Ed Sheeran       |     2
+ arman_f   | The Weeknd       |     4
+ arman_k   | Queen            |    30
+ aruzhan_t | The Beatles      |     6
+ beatriz_s | Bruno Mars       |    19
+ beatriz_s | Drake            |    19
+ bekzat_f  | Queen            |     9
+ bekzat_g  | Eminem           |     5
+ can_p     | Kendrick Lamar   |     2
+ can_p     | Queen            |     2
+ carla_f   | Taylor Swift     |     5
+ carla_n   | Adele            |     4
+ chloe_r   | Adele            |     1
+ chloe_r   | Coldplay         |     1
+ chloe_r   | Queen            |     1
+ dana_z    | Kendrick Lamar   |     2
+ dana_z    | Taylor Swift     |     2
+ daulet_g  | Eminem           |     6
+ daulet_t  | Eminem           |     4
+ david_s   | Queen            |    62
+ defne_m   | Adele            |     1
+ defne_m   | Daft Punk        |     1
+ defne_m   | Rihanna          |     1
+ elena_b   | Queen            |     9
+ elena_b   | The Beatles      |     9
+ elena_s   | Taylor Swift     |    43
+ elena_t   | Queen            |     4
+ emily_w   | Avicii           |     8
+ emma_e    | Drake            |    25
+ emre_b    | Eminem           |    35
+ ermek_z   | Daft Punk        |     8
+ gabriel_e | Taylor Swift     |     3
+ george_g  | Drake            |    47
+ gulnara_a | Ed Sheeran       |     3
+ gulnara_t | The Beatles      |     8
+ hannah_d  | Drake            |     9
+ hannah_k  | Adele            |     7
+ hannah_k  | Daft Punk        |     7
+ haruto_g  | Bruno Mars       |     1
+ hugo_k    | Coldplay         |     4
+ ivan_p    | Coldplay         |     7
+ javlon_d  | Ed Sheeran       |     7
+ jessica_a | Queen            |     9
+ jessica_f | Taylor Swift     |    12
+ jessica_k | Arctic Monkeys   |     3
+ jessica_s | Eminem           |     5
+ jessica_s | Taylor Swift     |     5
+ john_d    | Bruno Mars       |    19
+ kacper_s  | Rihanna          |    28
+ kacper_t  | Bruno Mars       |     8
+ kaito_e   | Kendrick Lamar   |     3
+ kaito_v   | Kanye West       |    18
+ laura_r   | Taylor Swift     |     3
+ leon_r    | Billie Eilish    |     7
+ lucas_s   | Dua Lipa         |     6
+ lucia_f   | Avicii           |    15
+ lukas_m   | Billie Eilish    |    30
+ madina_e  | Taylor Swift     |    10
+ madina_s  | Calvin Harris    |    20
+ madina_t  | Drake            |    18
+ maja_g    | Avicii           |     2
+ maja_g    | Kendrick Lamar   |     2
+ manon_k   | Taylor Swift     |     8
+ maxim_n   | Daft Punk        |    19
+ maxim_s   | Drake            |    26
+ megan_n   | Taylor Swift     |     5
+ natalia_r | Led Zeppelin     |     6
+ natalia_r | The Beatles      |     6
+ nazira_g  | Kendrick Lamar   |     5
+ nilufar_k | Billie Eilish    |    10
+ nurlan_a  | Kanye West       |     3
+ nurlan_b  | Metallica        |     8
+ nurlan_n  | Bruno Mars       |     7
+ nurlan_v  | Ed Sheeran       |    24
+ olga_n    | Eminem           |    48
+ oliver_p  | Ed Sheeran       |    18
+ olzhas_m  | The Weeknd       |    26
+ olzhas_p  | Queen            |     4
+ pavel_t   | Queen            |    19
+ piotr_z   | Eminem           |    27
+ priya_f   | The Weeknd       |    22
+ ren_e     | Eminem           |     8
+ rohan_p   | Taylor Swift     |    26
+ sarah_k   | Queen            |    16
+ sergey_t  | Eminem           |    12
+ sofia_g   | Adele            |    14
+ sofia_g   | Daft Punk        |    14
+ timur_b   | Taylor Swift     |    17
+ tyler_t   | Drake            |    32
+ tyler_z   | Arctic Monkeys   |     7
+ vikram_p  | The Weeknd       |     3
+ yerlan_a  | Calvin Harris    |     2
+ yerlan_a  | Kendrick Lamar   |     2
+ yerlan_a  | Queen            |     2
+ yerlan_g  | Calvin Harris    |     6
+ yerlan_n  | Eminem           |     6
+ yui_g     | Kendrick Lamar   |     6
+ yui_t     | Rihanna          |    22
+ yuki_t    | Taylor Swift     |     7
+ zofia_k   | Queen            |    12
+(115 rows)
+
+ week_start | plays | running_total | change_vs_prev_week 
+------------+-------+---------------+---------------------
+ 2026-06-01 |    95 |            95 |                    
+ 2026-06-08 |   118 |           213 |                  23
+ 2026-06-15 |    98 |           311 |                 -20
+ 2026-06-22 |   126 |           437 |                  28
+ 2026-06-29 |   101 |           538 |                 -25
+ 2026-07-06 |   122 |           660 |                  21
+ 2026-07-13 |   122 |           782 |                   0
+ 2026-07-20 |   110 |           892 |                 -12
+ 2026-07-27 |   133 |          1025 |                  23
+ 2026-08-03 |   147 |          1172 |                  14
+ 2026-08-10 |   129 |          1301 |                 -18
+ 2026-08-17 |   143 |          1444 |                  14
+ 2026-08-24 |   138 |          1582 |                  -5
+ 2026-08-31 |   150 |          1732 |                  12
+ 2026-09-07 |   173 |          1905 |                  23
+ 2026-09-14 |   160 |          2065 |                 -13
+ 2026-09-21 |   159 |          2224 |                  -1
+ 2026-09-28 |   191 |          2415 |                  32
+ 2026-10-05 |   162 |          2577 |                 -29
+ 2026-10-12 |   193 |          2770 |                  31
+ 2026-10-19 |   201 |          2971 |                   8
+ 2026-10-26 |   197 |          3168 |                  -4
+ 2026-11-02 |   184 |          3352 |                 -13
+ 2026-11-09 |   209 |          3561 |                  25
+ 2026-11-16 |   200 |          3761 |                  -9
+ 2026-11-23 |   169 |          3930 |                 -31
+(26 rows)
+
+ subscription | users | plays | plays_per_user | skip_rate_pct 
+--------------+-------+-------+----------------+---------------
+ free         |    65 |  2010 |           30.9 |          25.4
+ premium      |    34 |  1920 |           56.5 |          13.1
+(2 rows)
+
